@@ -1,0 +1,53 @@
+# =========================
+# Node (Client + Server)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# =========================
+# Environment Files
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# React Client Build
+# =========================
+client/build/
+client/.cache/
+client/.eslintcache/
+
+# =========================
+# Express Server Build (if using TS)
+# =========================
+server/dist/
+server/build/
+server/*.tsbuildinfo
+
+# =========================
+# Logs (Client + Server)
+# =========================
+logs/
+*.log
+
+# =========================
+# Editor / System Files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+coverage/
+tmp/
+temp/
